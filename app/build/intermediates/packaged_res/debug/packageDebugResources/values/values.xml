@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Campus Events Explorer</string>
+    <string name="widget_description">Shows countdown to your next bookmarked campus event</string>
+    <style name="Theme.CampusEventsExplorer" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#4F46E5</item>
+        <item name="postSplashScreenTheme">@style/Theme.CampusEventsExplorer.App</item>
+    </style>
+    <style name="Theme.CampusEventsExplorer.App" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+</resources>

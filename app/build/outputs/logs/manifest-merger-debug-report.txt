@@ -1,0 +1,793 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:2:1-47:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c7f0a8769e488c034c6b0e3f54217a73/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/4f0f22321f36b2c12fd3fbbb38bb921b/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/bd17c63585b4b62b5e1a70989f1c7771/transformed/navigation-common-2.8.9/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5262fb4403cfa2b6c08ed77bba7059df/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2df5efb7e97b3c1c1da8ed07d6897b85/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5ce0c0bc6646085de70d1c06d81b322c/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/17d193d987ceae8f464a9230dfe09455/transformed/navigation-compose-2.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:hilt-android:2.55] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/67325e8ea5fa3d94b2f02b06a873fa56/transformed/hilt-android-2.55/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/66538c46e71e0544f343b677ff027577/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.glance:glance:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/45b54a453b28f595a1db8535abd16365/transformed/glance-1.1.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:17:1-61:12
+MERGED from [androidx.glance:glance-material3:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2377a81631dab43bad76301762a6f993/transformed/glance-material3-1.1.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2cb176d898f0aaddc3af9d9ff357f9f2/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/1f675c01b6bcd488b0e568f36e960012/transformed/coil-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/4aada180c8aad01deaaf17b2b2495117/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/7c583453030ce577c5b9a5dcee78841b/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/3945ea5622a7f23e8eaa56deea1e1aaa/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/f99f74982643bd1ac78013428ccc207f/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a51b6554cd687597caf79ba14a429320/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/80e2e0206776fece578a6dc565286652/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e8839782cfbe39e67f6ba76f1e1c2ba9/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e7c4094727745dc5f94deb16abcbbb5d/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/25e535579ce55d4ac58b8005a536fefe/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/3d8d1ebbf1692487bc97739bc0feffee/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/88f9a898ab440cc722917fd570df6afa/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a49490244882bb51d8e1936d7e472611/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8ce323e2deb250a9fb62d232dc82f12a/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/86bc88cdf56ed96fe9dfe25620c60948/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5bb7ecb49316b11b2235c1a9889e3797/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8aec77333747c585039334f1b1f310ed/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c30bac630acf51503af54c986f3f0335/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime-ktx:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2f8e0167a7511b1c008eb9c9149343a3/transformed/work-runtime-ktx-2.7.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/f466be9a5e8dd2e36410f97f01ea3e1f/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/aadc37982ff45ca6cc4334b0cf715561/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9670096d7131ca90d7f7ba9023668073/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9011c838e9c2b16072b4c1a8cc04cea5/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4667ba503acba6c3626695e672ac45e/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/014042d89595b2054aba6d78e4a525d0/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/64c5b85e2b9cbd743af39ac587f47141/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cc511cdc5a738b20ad1e7f1a8f3b742d/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2c1605d4ac23b7f859b938aba535f1f7/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/d0eaadb2677f2866dfa9b527cac67175/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a486c419029a8b94984be44037a9f69c/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/38d00bcebfecfb8896a77baf03a56a3e/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2f5214a1bd1fcd3cdd6aa3c2d26589d7/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/94a4ccc42558f6f1dd7a78d22e703893/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5d7d0a6f450f9807cf58803cf5517f4a/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/de654df75ef20c1e717e147bcf1462c2/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0e3efa76fb18efa8814063a1ce0bb638/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5b6cfe5b382f89a7b6a8d27484b25378/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2e64e548600349eb458b316838452c7a/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/78e7714227fd186b50ec224959981907/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b17c0ef8b873a6522b296cd1f5fca57d/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c75d95bbb8b04663f9cf0ecbfcf66dcf/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/7f271ac303c835980393a6134b8a9eb8/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/557786d9d0e8aaabe07b6ba82eb88960/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8a8bdc8c04d6453bb5774b47743fe8cf/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/ecc51ec6bbb05c92b1a592ff99205f71/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a782ee8abf48ceea2001d214ebf9e608/transformed/ui-test-manifest-1.7.8/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e856757d429d6b19e2f8bc882d6ca439/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/ec3c53e0ece7da596ed657c0b7961bf8/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/48cdee61c972c2f76aafa0b2bffe85c0/transformed/activity-compose-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9529c97c2c03ae69abd0762ca0e2f78d/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/dec17bab87a37db57959b1b8030e9a8c/transformed/core-ktx-1.15.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cecbe28201e551d69474870831c72edd/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/476f4ed1f81c4458fc5c07a4766bcd5e/transformed/datastore-preferences-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.datastore:datastore:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/efc001b323e491af0e716cb2dfdae558/transformed/datastore-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/434f94a85469a0a613bf7be2352dd3c7/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15b0e306109b53413465da58ff59e2ea/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/435883a386036fc8ba7486252d2cebf3/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e8263832e755f9bce9bd2312b7e391c0/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2a253ffd62e35586edc88e42f97c4ab1/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e5fbfd8c39b1dac8f0a24acf290f9090/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a020d9b8efdf3028f7d97bb481adf072/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/174a590e38975935d159031257af1d49/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/13ab066b9ddd5f48a3286faca330ee58/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cf1dfb2bc82278534a0089b05fe1d311/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/30a74237510ca67f906c4fe036bdadd6/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e92cad210be61de56c430fe630b381db/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/156635f7ede0d04acd6356e06a63e383/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.55] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/538198a1477e68989b40e0f33a080075/transformed/dagger-lint-aar-2.55/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:4:22-64
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:5:5-77
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:5:22-74
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:6:22-76
+application
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:8:5-45:19
+INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:8:5-45:19
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:22:5-59:19
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:22:5-59:19
+MERGED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:23:5-28:19
+MERGED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:23:5-28:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/86bc88cdf56ed96fe9dfe25620c60948/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/86bc88cdf56ed96fe9dfe25620c60948/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a782ee8abf48ceea2001d214ebf9e608/transformed/ui-test-manifest-1.7.8/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a782ee8abf48ceea2001d214ebf9e608/transformed/ui-test-manifest-1.7.8/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/174a590e38975935d159031257af1d49/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/174a590e38975935d159031257af1d49/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cf1dfb2bc82278534a0089b05fe1d311/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cf1dfb2bc82278534a0089b05fe1d311/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:12:9-38
+	android:roundIcon
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:13:9-54
+	android:icon
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:11:9-43
+	android:allowBackup
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:10:9-35
+	android:theme
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:15:9-58
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:9:9-40
+activity#com.campusevents.explorer.MainActivity
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:18:9-26:20
+	android:windowSoftInputMode
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:21:13-55
+	android:exported
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:20:13-36
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:19:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:22:13-25:29
+action#android.intent.action.MAIN
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:24:17-77
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:24:27-74
+receiver#com.campusevents.explorer.data.notification.EventNotificationReceiver
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:29:9-31:40
+	android:exported
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:30:13-72
+receiver#com.campusevents.explorer.widget.EventCountdownWidgetReceiver
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:34:9-43:20
+	android:exported
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:36:13-36
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:35:13-64
+intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:37:13-39:29
+action#android.appwidget.action.APPWIDGET_UPDATE
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:38:17-84
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:38:25-81
+meta-data#android.appwidget.provider
+ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:40:13-42:71
+	android:resource
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:42:17-68
+	android:name
+		ADDED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml:41:17-58
+uses-sdk
+INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml
+INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c7f0a8769e488c034c6b0e3f54217a73/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c7f0a8769e488c034c6b0e3f54217a73/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/4f0f22321f36b2c12fd3fbbb38bb921b/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/4f0f22321f36b2c12fd3fbbb38bb921b/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/bd17c63585b4b62b5e1a70989f1c7771/transformed/navigation-common-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/bd17c63585b4b62b5e1a70989f1c7771/transformed/navigation-common-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5262fb4403cfa2b6c08ed77bba7059df/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5262fb4403cfa2b6c08ed77bba7059df/transformed/navigation-runtime-2.8.9/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2df5efb7e97b3c1c1da8ed07d6897b85/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2df5efb7e97b3c1c1da8ed07d6897b85/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5ce0c0bc6646085de70d1c06d81b322c/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5ce0c0bc6646085de70d1c06d81b322c/transformed/navigation-runtime-ktx-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/17d193d987ceae8f464a9230dfe09455/transformed/navigation-compose-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.9] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/17d193d987ceae8f464a9230dfe09455/transformed/navigation-compose-2.8.9/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:hilt-android:2.55] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/67325e8ea5fa3d94b2f02b06a873fa56/transformed/hilt-android-2.55/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.55] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/67325e8ea5fa3d94b2f02b06a873fa56/transformed/hilt-android-2.55/AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/66538c46e71e0544f343b677ff027577/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/66538c46e71e0544f343b677ff027577/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.glance:glance:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/45b54a453b28f595a1db8535abd16365/transformed/glance-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/45b54a453b28f595a1db8535abd16365/transformed/glance-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.glance:glance-material3:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2377a81631dab43bad76301762a6f993/transformed/glance-material3-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-material3:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2377a81631dab43bad76301762a6f993/transformed/glance-material3-1.1.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2cb176d898f0aaddc3af9d9ff357f9f2/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2cb176d898f0aaddc3af9d9ff357f9f2/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/1f675c01b6bcd488b0e568f36e960012/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/1f675c01b6bcd488b0e568f36e960012/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/4aada180c8aad01deaaf17b2b2495117/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/4aada180c8aad01deaaf17b2b2495117/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/7c583453030ce577c5b9a5dcee78841b/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/7c583453030ce577c5b9a5dcee78841b/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/3945ea5622a7f23e8eaa56deea1e1aaa/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/3945ea5622a7f23e8eaa56deea1e1aaa/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/f99f74982643bd1ac78013428ccc207f/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/f99f74982643bd1ac78013428ccc207f/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a51b6554cd687597caf79ba14a429320/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a51b6554cd687597caf79ba14a429320/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/80e2e0206776fece578a6dc565286652/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/80e2e0206776fece578a6dc565286652/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e8839782cfbe39e67f6ba76f1e1c2ba9/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e8839782cfbe39e67f6ba76f1e1c2ba9/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e7c4094727745dc5f94deb16abcbbb5d/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e7c4094727745dc5f94deb16abcbbb5d/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/25e535579ce55d4ac58b8005a536fefe/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/25e535579ce55d4ac58b8005a536fefe/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/3d8d1ebbf1692487bc97739bc0feffee/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/3d8d1ebbf1692487bc97739bc0feffee/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/88f9a898ab440cc722917fd570df6afa/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/88f9a898ab440cc722917fd570df6afa/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a49490244882bb51d8e1936d7e472611/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a49490244882bb51d8e1936d7e472611/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8ce323e2deb250a9fb62d232dc82f12a/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8ce323e2deb250a9fb62d232dc82f12a/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/86bc88cdf56ed96fe9dfe25620c60948/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/86bc88cdf56ed96fe9dfe25620c60948/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5bb7ecb49316b11b2235c1a9889e3797/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5bb7ecb49316b11b2235c1a9889e3797/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8aec77333747c585039334f1b1f310ed/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8aec77333747c585039334f1b1f310ed/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c30bac630acf51503af54c986f3f0335/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c30bac630acf51503af54c986f3f0335/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2f8e0167a7511b1c008eb9c9149343a3/transformed/work-runtime-ktx-2.7.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.work:work-runtime-ktx:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2f8e0167a7511b1c008eb9c9149343a3/transformed/work-runtime-ktx-2.7.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/f466be9a5e8dd2e36410f97f01ea3e1f/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/f466be9a5e8dd2e36410f97f01ea3e1f/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/aadc37982ff45ca6cc4334b0cf715561/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/aadc37982ff45ca6cc4334b0cf715561/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9670096d7131ca90d7f7ba9023668073/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9670096d7131ca90d7f7ba9023668073/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9011c838e9c2b16072b4c1a8cc04cea5/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9011c838e9c2b16072b4c1a8cc04cea5/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4667ba503acba6c3626695e672ac45e/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4667ba503acba6c3626695e672ac45e/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/014042d89595b2054aba6d78e4a525d0/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/014042d89595b2054aba6d78e4a525d0/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/64c5b85e2b9cbd743af39ac587f47141/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/64c5b85e2b9cbd743af39ac587f47141/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cc511cdc5a738b20ad1e7f1a8f3b742d/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cc511cdc5a738b20ad1e7f1a8f3b742d/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2c1605d4ac23b7f859b938aba535f1f7/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2c1605d4ac23b7f859b938aba535f1f7/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/d0eaadb2677f2866dfa9b527cac67175/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/d0eaadb2677f2866dfa9b527cac67175/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a486c419029a8b94984be44037a9f69c/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a486c419029a8b94984be44037a9f69c/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/38d00bcebfecfb8896a77baf03a56a3e/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/38d00bcebfecfb8896a77baf03a56a3e/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2f5214a1bd1fcd3cdd6aa3c2d26589d7/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2f5214a1bd1fcd3cdd6aa3c2d26589d7/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/94a4ccc42558f6f1dd7a78d22e703893/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/94a4ccc42558f6f1dd7a78d22e703893/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5d7d0a6f450f9807cf58803cf5517f4a/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5d7d0a6f450f9807cf58803cf5517f4a/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/de654df75ef20c1e717e147bcf1462c2/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/de654df75ef20c1e717e147bcf1462c2/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0e3efa76fb18efa8814063a1ce0bb638/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0e3efa76fb18efa8814063a1ce0bb638/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5b6cfe5b382f89a7b6a8d27484b25378/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/5b6cfe5b382f89a7b6a8d27484b25378/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2e64e548600349eb458b316838452c7a/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2e64e548600349eb458b316838452c7a/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/78e7714227fd186b50ec224959981907/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/78e7714227fd186b50ec224959981907/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b17c0ef8b873a6522b296cd1f5fca57d/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b17c0ef8b873a6522b296cd1f5fca57d/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c75d95bbb8b04663f9cf0ecbfcf66dcf/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/c75d95bbb8b04663f9cf0ecbfcf66dcf/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/7f271ac303c835980393a6134b8a9eb8/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/7f271ac303c835980393a6134b8a9eb8/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/557786d9d0e8aaabe07b6ba82eb88960/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/557786d9d0e8aaabe07b6ba82eb88960/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8a8bdc8c04d6453bb5774b47743fe8cf/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/8a8bdc8c04d6453bb5774b47743fe8cf/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/ecc51ec6bbb05c92b1a592ff99205f71/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/ecc51ec6bbb05c92b1a592ff99205f71/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a782ee8abf48ceea2001d214ebf9e608/transformed/ui-test-manifest-1.7.8/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a782ee8abf48ceea2001d214ebf9e608/transformed/ui-test-manifest-1.7.8/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e856757d429d6b19e2f8bc882d6ca439/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e856757d429d6b19e2f8bc882d6ca439/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/ec3c53e0ece7da596ed657c0b7961bf8/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/ec3c53e0ece7da596ed657c0b7961bf8/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/48cdee61c972c2f76aafa0b2bffe85c0/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/48cdee61c972c2f76aafa0b2bffe85c0/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9529c97c2c03ae69abd0762ca0e2f78d/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9529c97c2c03ae69abd0762ca0e2f78d/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/dec17bab87a37db57959b1b8030e9a8c/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/dec17bab87a37db57959b1b8030e9a8c/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cecbe28201e551d69474870831c72edd/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cecbe28201e551d69474870831c72edd/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/476f4ed1f81c4458fc5c07a4766bcd5e/transformed/datastore-preferences-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/476f4ed1f81c4458fc5c07a4766bcd5e/transformed/datastore-preferences-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/efc001b323e491af0e716cb2dfdae558/transformed/datastore-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/efc001b323e491af0e716cb2dfdae558/transformed/datastore-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/434f94a85469a0a613bf7be2352dd3c7/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/434f94a85469a0a613bf7be2352dd3c7/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15b0e306109b53413465da58ff59e2ea/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15b0e306109b53413465da58ff59e2ea/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/435883a386036fc8ba7486252d2cebf3/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/435883a386036fc8ba7486252d2cebf3/transformed/core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e8263832e755f9bce9bd2312b7e391c0/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e8263832e755f9bce9bd2312b7e391c0/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2a253ffd62e35586edc88e42f97c4ab1/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/2a253ffd62e35586edc88e42f97c4ab1/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e5fbfd8c39b1dac8f0a24acf290f9090/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e5fbfd8c39b1dac8f0a24acf290f9090/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a020d9b8efdf3028f7d97bb481adf072/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a020d9b8efdf3028f7d97bb481adf072/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/174a590e38975935d159031257af1d49/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/174a590e38975935d159031257af1d49/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/13ab066b9ddd5f48a3286faca330ee58/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/13ab066b9ddd5f48a3286faca330ee58/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cf1dfb2bc82278534a0089b05fe1d311/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/cf1dfb2bc82278534a0089b05fe1d311/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/30a74237510ca67f906c4fe036bdadd6/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/30a74237510ca67f906c4fe036bdadd6/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e92cad210be61de56c430fe630b381db/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e92cad210be61de56c430fe630b381db/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/156635f7ede0d04acd6356e06a63e383/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/156635f7ede0d04acd6356e06a63e383/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.55] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/538198a1477e68989b40e0f33a080075/transformed/dagger-lint-aar-2.55/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.55] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/538198a1477e68989b40e0f33a080075/transformed/dagger-lint-aar-2.55/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/dhanush.thota/Desktop/CampusEventsExplorer/app/src/main/AndroidManifest.xml
+activity#androidx.glance.appwidget.action.ActionTrampolineActivity
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:23:9-28:62
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:25:13-35
+	android:excludeFromRecents
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:26:13-46
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:27:13-37
+	android:theme
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:28:13-59
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:24:13-85
+activity#androidx.glance.appwidget.action.InvisibleActionTrampolineActivity
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:29:9-36:81
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:31:13-35
+	android:launchMode
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:33:13-48
+	android:noHistory
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:34:13-37
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:32:13-37
+	android:theme
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:36:13-78
+	android:taskAffinity
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:35:13-91
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:30:13-94
+receiver#androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:38:9-41:40
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:40:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:39:13-92
+receiver#androidx.glance.appwidget.UnmanagedSessionReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:42:9-45:40
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:44:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:45:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:43:13-78
+receiver#androidx.glance.appwidget.MyPackageReplacedReceiver
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:46:9-53:20
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:48:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:49:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:47:13-79
+intent-filter#action:name:android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:50:13-52:29
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:51:17-84
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:51:25-81
+service#androidx.glance.appwidget.GlanceRemoteViewsService
+ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:55:9-58:72
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:57:13-36
+	android:permission
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:58:13-69
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/AndroidManifest.xml:56:13-78
+service#androidx.core.widget.RemoteViewsCompatService
+ADDED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:24:9-27:63
+	tools:ignore
+		ADDED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:27:13-60
+	android:permission
+		ADDED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:26:13-69
+	android:name
+		ADDED from [androidx.core:core-remoteviews:1.1.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a58637a094e664dd266d0c82aed1db0d/transformed/core-remoteviews-1.1.0/AndroidManifest.xml:25:13-73
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/86bc88cdf56ed96fe9dfe25620c60948/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/86bc88cdf56ed96fe9dfe25620c60948/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/86bc88cdf56ed96fe9dfe25620c60948/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:25:22-65
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:26:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:27:5-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:27:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:28:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:28:22-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:31:9-39:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/174a590e38975935d159031257af1d49/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/174a590e38975935d159031257af1d49/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:35:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:33:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:32:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:36:13-38:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:38:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:37:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:41:9-46:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:44:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:45:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:46:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:43:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:42:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:47:9-53:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:50:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:51:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:52:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:53:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:49:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:48:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:54:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:57:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:58:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:56:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:55:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/AndroidManifest.xml:140:25-85
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/091af349996f058af135fd7878befee7/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+permission#com.campusevents.explorer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+uses-permission#com.campusevents.explorer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/15dfadbad69f1fc20b3f19cfc1242a00/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/e4bfebea4772d18874f70f345d756025/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a782ee8abf48ceea2001d214ebf9e608/transformed/ui-test-manifest-1.7.8/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a782ee8abf48ceea2001d214ebf9e608/transformed/ui-test-manifest-1.7.8/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.8] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/a782ee8abf48ceea2001d214ebf9e608/transformed/ui-test-manifest-1.7.8/AndroidManifest.xml:24:13-63
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/0843e2b74206b8677f94f4ead37c15d1/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/dhanush.thota/.gradle/caches/8.11.1/transforms/fa68c6762d9e80c232645dc9d8a4c56d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.campusevents.explorer.app-debug-76:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.campusevents.explorer.app-main-78:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.campusevents.explorer.app-debug-76:/xml_event_countdown_widget_info.xml.flat",
+        "source": "com.campusevents.explorer.app-main-78:/xml/event_countdown_widget_info.xml"
+    },
+    {
+        "merged": "com.campusevents.explorer.app-debug-76:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.campusevents.explorer.app-main-78:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.campusevents.explorer.app-debug-76:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.campusevents.explorer.app-main-78:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.campusevents.explorer.app-debug-76:/raw_events.json.flat",
+        "source": "com.campusevents.explorer.app-main-78:/raw/events.json"
+    },
+    {
+        "merged": "com.campusevents.explorer.app-debug-76:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.campusevents.explorer.app-main-78:/mipmap-hdpi/ic_launcher_round.xml"
+    }
+]

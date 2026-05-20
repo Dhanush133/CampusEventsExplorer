@@ -1,0 +1,36 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.campusevents.explorer.app-mergeDebugResources-74:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "/Users/dhanush.thota/.gradle/caches/8.11.1/transforms/b7a146130c5004e464e27b60c150a807/transformed/glance-appwidget-1.1.1/res/values-v23/values-v23.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    },
+                    "to": {
+                        "startLines": "4",
+                        "startColumns": "4",
+                        "startOffsets": "184",
+                        "endColumns": "55",
+                        "endOffsets": "235"
+                    }
+                },
+                {
+                    "source": "/Users/dhanush.thota/.gradle/caches/8.11.1/transforms/9327873db4ab8fe06b7e22e569336c17/transformed/work-runtime-2.7.1/res/values-v23/values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}

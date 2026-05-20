@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.campusevents.explorer.ui.viewmodels.AddEditEventViewModel
